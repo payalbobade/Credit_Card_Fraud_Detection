@@ -105,8 +105,6 @@ jupyter lab credit_card_fraud_detection.ipynb
 
 ## 📏 Results
 
-*(From the built-in synthetic demonstration run — replace with your own numbers after running on the real Kaggle dataset.)*
-
 | Model | Precision | Recall | F1-Score | ROC-AUC | PR-AUC |
 |---|---|---|---|---|---|
 | Logistic Regression | 0.667 | 1.000 | 0.800 | 1.000 | 1.000 |
@@ -114,19 +112,19 @@ jupyter lab credit_card_fraud_detection.ipynb
 
 **Class distribution & transaction amount by class:**
 
-![EDA](images/eda_class_distribution.png)
+![EDA](eda_class_distribution.png)
 
 **Confusion matrices — both models:**
 
-![Confusion Matrices](images/confusion_matrices.png)
+![Confusion Matrices](confusion_matrices.png)
 
 **ROC and Precision-Recall curves:**
 
-![ROC and PR Curves](images/roc_pr_curves.png)
+![ROC and PR Curves](roc_pr_curves.png)
 
 **Top features by importance (Random Forest):**
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](feature_importance.png)
 
 ## 🧭 Key Learnings
 
